@@ -1,0 +1,42 @@
+﻿-- 001_create_tables.sql
+-- Cria as tabelas basicas para a aplicação
+
+CREATE TABLE IF NOT EXISTS Role (
+    "Id" uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    "Name" text NOT NULL,
+    "CreatedAt" timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS Users (
+    "Id" uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    "Name" text NOT NULL UNIQUE,
+    "Email" text NOT NULL UNIQUE,
+    "IsActive" boolean NOT NULL DEFAULT true,
+    "PasswordHash" text NOT NULL,
+    "RoleId" uuid REFERENCES Role("Id"),
+    "CreatedAt" timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS Company (
+    "Id" uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    "Name" text NOT NULL,
+    "Cnpj" text NULL,
+    "CreatedAt" timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS License (
+    "Id" uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    "CompanyId" uuid REFERENCES Company("Id"),
+    "Key" text NOT NULL,
+    "ExpiresAt" timestamptz NULL,
+    "CreatedAt" timestamptz NOT NULL DEFAULT now()
+);
+
+CREATE TABLE IF NOT EXISTS FiscalEntry (
+    "Id" uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    "CompanyId" uuid REFERENCES Company("Id"),
+    "Description" text,
+    "Amount" numeric(18,2) NOT NULL DEFAULT 0,
+    "Date" date NOT NULL,
+    "CreatedAt" timestamptz NOT NULL DEFAULT now()
+);

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="GestaoFiscal.Application/GestaoFiscal.Application.csproj" />
+  <Project Path="GestaoFiscal.Domain/GestaoFiscal.Domain.csproj" />
+  <Project Path="GestaoFiscal.Infrastructure/GestaoFiscal.Infrastructure.csproj" />
+  <Project Path="GestaoFiscal.Tests/GestaoFiscal.Tests.csproj" />
+  <Project Path="GestaoFiscal.WebApi/GestaoFiscal.WebApi.csproj" />
+</Solution>

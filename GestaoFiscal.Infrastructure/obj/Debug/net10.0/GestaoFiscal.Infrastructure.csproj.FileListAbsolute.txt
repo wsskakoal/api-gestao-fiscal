@@ -1,0 +1,17 @@
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Infrastructure.deps.json
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Infrastructure.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Infrastructure.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Application.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Domain.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Application.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\bin\Debug\net10.0\GestaoFiscal.Domain.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.csproj.AssemblyReference.cache
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.AssemblyInfoInputs.cache
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.AssemblyInfo.cs
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.csproj.CoreCompileInputs.cache
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFi.A3BA8A72.Up2Date
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\refint\GestaoFiscal.Infrastructure.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\GestaoFiscal.Infrastructure.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Infrastructure\obj\Debug\net10.0\ref\GestaoFiscal.Infrastructure.dll

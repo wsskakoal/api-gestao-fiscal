@@ -1,0 +1,11 @@
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\bin\Debug\net10.0\GestaoFiscal.Domain.deps.json
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\bin\Debug\net10.0\GestaoFiscal.Domain.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\bin\Debug\net10.0\GestaoFiscal.Domain.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.AssemblyInfoInputs.cache
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.AssemblyInfo.cs
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.csproj.CoreCompileInputs.cache
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\refint\GestaoFiscal.Domain.dll
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\GestaoFiscal.Domain.pdb
+D:\ProjetosWyllian\antigravidade\sik-alfa\backend\GestaoFiscal.Domain\obj\Debug\net10.0\ref\GestaoFiscal.Domain.dll

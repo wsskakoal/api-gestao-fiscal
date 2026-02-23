@@ -1,0 +1,38 @@
+﻿using System.Data;
+using Dapper;
+
+public class DatabaseMigrator
+{
+    private readonly IDbConnection _connection;
+
+    public DatabaseMigrator(IDbConnection connection)
+    {
+        _connection = connection;
+    }
+
+    public void Migrate()
+    {
+        // Run all scripts found in Database/Scripts in alphabetical order
+        var basePath = AppContext.BaseDirectory;
+        var assemblyPath = System.IO.Path.GetDirectoryName(typeof(Program).Assembly.Location)!;
+        var projectRoot = System.IO.Path.GetFullPath(System.IO.Path.Combine(assemblyPath, "..", "..", "..", ".."));
+        var scriptsPath = System.IO.Path.Combine(projectRoot, "Database", "Scripts");
+
+        if (!System.IO.Directory.Exists(scriptsPath))
+            return;
+
+        var files = System.IO.Directory.GetFiles(scriptsPath, "*.sql")
+            .OrderBy(f => f, StringComparer.Ordinal)
+            .ToList();
+
+        foreach (var file in files)
+        {
+            var sql = System.IO.File.ReadAllText(file);
+            if (string.IsNullOrWhiteSpace(sql))
+                continue;
+
+            // Execute script (allow multiple statements)
+            _connection.Execute(sql);
+        }
+    }
+}

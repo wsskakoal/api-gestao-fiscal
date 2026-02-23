@@ -1,0 +1,57 @@
+﻿using System.Data;
+using Dapper;
+using System.Linq;
+
+namespace GestaoFiscal.Infrastructure.Database;
+
+public class DatabaseMigrator
+{
+    private readonly IDbConnection _connection;
+
+    public DatabaseMigrator(IDbConnection connection)
+    {
+        _connection = connection;
+    }
+
+    public void Migrate(string? scriptsFolder = null)
+    {
+        var assemblyPath = System.IO.Path.GetDirectoryName(typeof(DatabaseMigrator).Assembly.Location)!;
+        var projectRoot = System.IO.Path.GetFullPath(System.IO.Path.Combine(assemblyPath, "..", "..", "..", ".."));
+        var scriptsPath = scriptsFolder ?? System.IO.Path.Combine(projectRoot, "GestaoFiscal.Infrastructure", "Database", "Scripts");
+
+        if (!System.IO.Directory.Exists(scriptsPath))
+            return;
+
+        var files = System.IO.Directory.GetFiles(scriptsPath, "*.sql")
+            .OrderBy(f => f, StringComparer.Ordinal)
+            .ToList();
+
+        var openedHere = false;
+        try
+        {
+            if (_connection.State != ConnectionState.Open)
+            {
+                _connection.Open();
+                openedHere = true;
+            }
+
+            foreach (var file in files)
+            {
+                var sql = System.IO.File.ReadAllText(file);
+                if (string.IsNullOrWhiteSpace(sql))
+                    continue;
+
+                using (var tran = _connection.BeginTransaction())
+                {
+                    _connection.Execute(sql, transaction: tran);
+                    tran.Commit();
+                }
+            }
+        }
+        finally
+        {
+            if (openedHere && _connection.State == ConnectionState.Open)
+                _connection.Close();
+        }
+    }
+}
